@@ -1,3 +1,10 @@
+# Meeting #2 [4.02.25]
+### Present:
+- Julian
+- Hitey
+- Alissa
+- Shaian
+
 # Topics of discussion
 ###  Deliverables for project pt 2
 - UI Mockups (On Figma)
@@ -10,3 +17,6 @@
 - To-do:
 * Assign tasks to everyone 
 * Update wiki to make note of contributions
+* Break user stories into subissues
+* Ideate on UI sketch
+
