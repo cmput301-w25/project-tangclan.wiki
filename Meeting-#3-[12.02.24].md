@@ -30,6 +30,12 @@ To be filled in.
 
 ***
 
+## Project Part 2 Deliverables Links
+### UI Mockups: 
+### CRC Cards: 
+
+***
+
 ## Notes for Project Part 3
 (prospective)
 
@@ -37,5 +43,19 @@ To be filled in.
 * Set up the database as a part of the programming done over Reading Week so that the base is complete. Firebase is stupid, charges people beyond **certain r/w thresholds so be careful about testing**. 
     * Might want to **test stuff on a different databases**. Talk to Seth (another TA) about that.
     * In the same vein, **consider scalability for multiple users** (even if our app isn't revolutionary.) 
-    * Suggestion was to have collections link around instead of doing direct referencing.
+    * Suggestion was to have collections link around instead of going the direct route.
+
+* Make sure to set up our schedule around what is strictly necessary and then look towards other stuff after that. Be careful - requirements will keep changing, and we can expect new ones or modifications to older ones throughout the semester.
+
+* (quoted from Discord) `- You follow a user which then allow you to see the most recent mood of that user. As far as I understand, you don't get to see the whole mood history of user that you follow, just the most recent one.` Discussed what this meant during the meeting, and how to represent this in our design. Things may change still.
+
+* Take inspiration from other social media apps for how things should work on a high level. (X, for instance)
+
+
+### Team Talks
+* Are we working during Reading Week? Yes, we are!
+* Decide on a breakdown of tasks for Reading Week soon, as well as what we're aiming to get done by the end of Reading Week too.
+* Wow Factor - strictly a discussion for when we have all prerequisites completed. The two being considered now are a virtual pet or a calendar view of moods.
+
+
 
