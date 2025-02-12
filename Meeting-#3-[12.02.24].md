@@ -5,12 +5,12 @@
 - Komal
 - Shaian
 - Hitey
-- Julian (online)
+- Julian 
 
 ***
 
 # Topics of discussion
-###  Deliverables for Project Part 2
+##  Deliverables for Project Part 2
 _(ordered by most to least complete)_
 
 * **Project Backlog** - Looks good! Handle repeating subissues by mentioning prerequisite subissues somewhere in the panel on the right within a User Story.
@@ -22,7 +22,7 @@ _(ordered by most to least complete)_
 
 ***
 
-### Division of Labour for Project Part 2
+## Division of Labour for Project Part 2
 (retrospective)
 
 To be filled in.
@@ -30,4 +30,10 @@ To be filled in.
 
 ***
 
-### Notes for Project Part 3
+## Notes for Project Part 3
+(prospective)
+
+### TA Wisdom
+* Set up the database as a part of the programming done over Reading Week so that the base is complete. Firebase is stupid and charges people beyond certain r/w thresholds so be careful about testing. Might want to test stuff on a different database. Talk to Seth (another TA) about that.
+* 
+
