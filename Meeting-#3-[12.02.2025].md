@@ -1,4 +1,4 @@
-# Meeting #3 [12.02.24]
+# Meeting #3 [12.02.2025]
 ### Present: (6/6)
 - Selena
 - Alissa
