@@ -1,5 +1,5 @@
 # Meeting #2 [4.02.25]
-### Present:
+### Present: (4/6)
 - Julian
 - Hitey
 - Alissa
