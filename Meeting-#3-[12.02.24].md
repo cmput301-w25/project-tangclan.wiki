@@ -34,6 +34,8 @@ To be filled in.
 (prospective)
 
 ### TA Wisdom
-* Set up the database as a part of the programming done over Reading Week so that the base is complete. Firebase is stupid and charges people beyond certain r/w thresholds so be careful about testing. Might want to test stuff on a different database. Talk to Seth (another TA) about that.
-* 
+* Set up the database as a part of the programming done over Reading Week so that the base is complete. Firebase is stupid, charges people beyond **certain r/w thresholds so be careful about testing**. 
+      * Might want to **test stuff on a different databases**. Talk to Seth (another TA) about that.
+      * In the same vein, **consider scalability for multiple users** (even if our app isn't revolutionary.) 
+      * Suggestion was to have collections link around instead of doing direct referencing.
 
