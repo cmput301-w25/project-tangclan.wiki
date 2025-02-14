@@ -33,19 +33,16 @@
 ## FollowingBook
 | Responsibilities  | Collaborators |
 | ------------- | ------------- |
-| -Store list of users the participant follows  | -Profile  |
+| -Stores list of users the participant follows and is followed by  | -Profile  |
 | -Store received follow requests  | -MoodEventBook  |
 | -Accept or reject follow requests  | -Database  |
 | -Fetch and store the most recent mood events from followed users  |   |
 | -Filter followed mood events by: Date, Mood type, Text explanation keyword  |   |
-| - Knows followers  |   |
-| - Knows following  |   |
 | - Knows number of followers  |  |
 | - Knows number following  |   |
 | - Can increment number of followers/following  |   |
 | - Can decrement number of followers/following  |   |
-| - Can add profiles to and delete profiles from followers  |  |
-| - Can add profiles to and delete profiles from following  |   |
+| - Can add and delete profiles from the followers list  |  |
 
 ## MoodEventBook
 | Responsibilities  | Collaborators |
