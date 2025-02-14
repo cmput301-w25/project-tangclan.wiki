@@ -1,12 +1,10 @@
 ## Mood 
 | Responsibilities  | Collaborators |
 | ------------- | ------------- |
-| - Knows colour  | - MoodEvent  |
-| - Knows emoticon  |   |
-| - Knows emotional state  |   |
+| -Retrieve mood details including colour, emoticon, and emotional state  | - MoodEvent  |
 | -Define different types of moods (e.g. Anger, Happiness, Sadness, etc)  |   |
 | -Provide an emoticon associated with a colour for each mood  |   |
-| -Retrieve mood details  |   |
+
 
 
 
