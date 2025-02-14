@@ -22,13 +22,13 @@
 ## MoodEvent
 | Responsibilities  | Collaborators |
 | ------------- | ------------- |
-|-Adds and Stores the following attributes: mood, triggers, social situation, current date and time of the post, a REQUIRED emotional state, OPTIONAL triggers, OPTIONAL emoticons, A brief explanation of an event |-Mood  |
+|-Allow viewing, editing, and deleting mood events |-Mood  |
 | -Stores mood entry with time stamp  | - MoodEventBook  |
 |-Record emotional state, optional trigger, and optional social situation  | - Database  |
 |-Allow brief text for user to explain feelings with a max of 20 characters |   |
 |-Store optional photo  |   |
 |-Store optional location  |   |
-|-Allow viewing, editing, and deleting mood events  |   |
+
 
 ## FollowingBook
 | Responsibilities  | Collaborators |
