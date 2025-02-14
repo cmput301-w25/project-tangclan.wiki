@@ -25,13 +25,13 @@ _(ordered by most to least complete)_
 ## Division of Labour for Project Part 2
 (retrospective)
 
-To be filled in.
-
+UI Mockups: Alissa, Julian, Selena, Komal, Hitey
+CRC Cards: Shaian, Julian, Hitey, Selena
 
 ***
 
 ## Project Part 2 Deliverables Links
-### UI Mockups: 
+### UI Mockups: https://github.com/cmput301-w25/project-tangclan/wiki/UI-Mockup-Diagram
 ### CRC Cards: 
 
 ***
