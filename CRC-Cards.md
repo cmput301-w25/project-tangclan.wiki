@@ -48,11 +48,10 @@
 | Responsibilities  | Collaborators |
 | ------------- | ------------- |
 | - Knows Mood Events  | -MoodEvent  |
-| - Knows number of Mood events  | -Database  |
+| -Store and manage a collection of MoodEvents  | -Database  |
 | - Can fetch a single mood Event  |   |
 | - Can increment/decrement number of Mood events  |   |
 | - Can add a mood to, and delete a mood event from Mood Events list  |   |
-| -Store and manage a collection of MoodEvents  |   |
 | -Sort moods in reverse chronological order |   |
 | -Filter events by: Date, Mood type, Text explanation keywords |   |
 | -Display a list of mood events  |   |
