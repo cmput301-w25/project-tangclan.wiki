@@ -78,7 +78,7 @@
 | -Allow users to send and accept follow requests  | -Database  |
 | -Display maps of mood events  |   |
 | - Displays UI such as buttons, texts, images,etc. Also calls methods from other classes to make changes to what's being displayed(such as displaying a new fragment) and what's on the database  |   |
-| - Should also contain general flow of program(such as which fragment to transition from and to  | |
+| - Should also contain general flow of program (such as which fragment to transition from and to)  | |
 
 
 
