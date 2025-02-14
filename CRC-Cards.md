@@ -11,13 +11,9 @@
 ## Profile
 | Responsibilities  | Collaborators |
 | ------------- | ------------- |
-| - Knows username  | - Database  |
-| - Knows password  | - MoodEvent  |
-| - Knows email  |   |
-| - Knows age  |   |
-| - Knows FollowingBook  |   |
+| - Can edit and retrieve username, password, email, age  | - Database  |
+| - Knows FollowingBook  | - MoodEvent |
 | - Knows MoodEventBook  |   |
-| - Can edit user username, password, email, age  |  |
 | - Store unique username  |   |
 | - Keep mood event history  |   |
 | - Manage permissions for followers  |   |
