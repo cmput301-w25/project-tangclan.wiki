@@ -32,8 +32,8 @@ _(ordered by most to least complete)_
 
 ## Project Part 2 Deliverables Links
 ### UI Mockups: https://github.com/cmput301-w25/project-tangclan/wiki/UI-Mockup-Diagram
-### UI Storyboard: 
-### CRC Cards: 
+### UI Storyboard: https://github.com/cmput301-w25/project-tangclan/wiki/UI-Storyboard-Sequence
+### CRC Cards: https://github.com/cmput301-w25/project-tangclan/wiki/CRC-Cards
 
 ***
 
