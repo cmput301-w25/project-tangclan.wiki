@@ -21,7 +21,7 @@
 * **Assign ourselves to user stories and update the board** here, on GitHub, so he can keep an eye on our progress.
 * **Testing:** Super important! This includes: unit, UI and mock testing.
      * This stuff **may get out of hand and complicated**, be careful. Might want to start early.
-     * 'mocking' may seem ineffective at first, bit it tests all layers. complex methods, haven't been taught this yet.
+     * 'mocking' may seem ineffective at first, but it tests all layers. complex methods, haven't been taught this yet.
      * But we will essentially follow what we have been taught in the lab for both unit and UI testing.
      * He is not depending on our database since we will be providing the 'seed' data for testing.
 * **UML Class Diagram**: This is due for Project Part 3. It's an art in and of itself, to do this perfectly. So start early - do it while we work and iterate frequently. Don't have one person take care of it for the sake of ensuring it isn't biased or wrong.
