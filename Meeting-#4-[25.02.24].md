@@ -78,9 +78,11 @@ Just that.
 
 ## Team Plans and Talks
 ## Main Tasks 
-* Discuss user stories and how we want to assign those. Make a plan for each of these two weeks.
+* Discuss user stories and how we want to assign those. 
+* Make a plan for each of these two weeks.
 * Start writing tests.
 * Start making UML diagrams.
+* (maybe?) Practice for demo.
 * (low priority) Update CRC cards.
 
 ## Task Division
