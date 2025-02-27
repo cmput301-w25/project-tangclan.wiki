@@ -16,6 +16,8 @@
 ***
 
 ## TA Wisdom
+* We will receive feedback for Project Part 2 (since we need to address this for Part 3) as soon as he is done marking it! But on a precursory skim, things has seemed to be in order.
+     * **CRC Card Formatting**: Edit these so that they don't have labelled columns and separated rows. We don't need to do this immediately but the idea is that we should update it eventually for Part 3 alongside everything else, just for the sake of convention.
 * **Assign ourselves to user stories and update the board** here, on GitHub, so he can keep an eye on our progress.
 * **Testing:** Super important! This includes: unit, UI and mock testing.
      * 'mocking' may seem ineffective at first, bit it tests all layers. complex methods, haven't been taught this yet.
@@ -23,8 +25,7 @@
      * He is not depending on our database since we will be providing the 'seed' data for testing.
 * **UML Class Diagram**: This is due for Project Part 3. It's an art in and of itself, to do this perfectly. So start early - do it while we work and iterate frequently. Don't have one person take care of it for the sake of ensuring it isn't biased or wrong.
 * **Documentation**: Make sure to document all classes and methods. 
-* **CRC Card Formatting**: Edit these so that they don't have labelled columns and separated rows. We don't need to do this immediately but the idea is that we should update it eventually for Part 3 alongside everything else, just for the sake of convention.
-* **Part 3 Demo Instructions**: <covered in the sections below>
+* **Part 3 Demo Instructions**: [covered in the sections below]
 
 ***
 
