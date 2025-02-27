@@ -20,6 +20,7 @@
      * **CRC Card Formatting**: Edit these so that they don't have labelled columns and separated rows. We don't need to do this immediately but the idea is that we should update it eventually for Part 3 alongside everything else, just for the sake of convention.
 * **Assign ourselves to user stories and update the board** here, on GitHub, so he can keep an eye on our progress.
 * **Testing:** Super important! This includes: unit, UI and mock testing.
+     * This stuff **may get out of hand and complicated**, be careful. Might want to start early.
      * 'mocking' may seem ineffective at first, bit it tests all layers. complex methods, haven't been taught this yet.
      * But we will essentially follow what we have been taught in the lab for both unit and UI testing.
      * He is not depending on our database since we will be providing the 'seed' data for testing.
@@ -29,4 +30,46 @@
 
 ***
 
+## For Next Tuesday (March 4th)
+
+
+***
+
 ##  Deliverables for Project Part 3
+### Addressing Feedback from Part 2
+* CRC Card updates as specified.
+* TBA
+
+### Code Base of Prototype
+Our source code will be inspected. Make sure to assign ourselves to + complete user stories and hit our goal that we specified in Part 2 (`'about half the requirements'` _(from the eClass)_)
+
+### Code Documentation
+Be good about comments. 
+* Should have a brief introductory comment describing its purpose or role within the application or a design pattern, as well as any currently outstanding issues.
+* Provide Javadoc interface documentation for your model classes and their public methods (at least).
+
+### **Test Cases:**
+* Write runnable tests for your model and control classes. Provide intent tests for the requirements you have done. Deliver the test code to your source repository. If you have test data files, also include those. 
+* Test data should be realistic.
+
+### UML Class Diagram(s)
+Literally just that, including details on key attributes and methods.
+
+### [UPDATE] User Interface Mockups and Storyboard Sequences
+
+### **Sprint Planning and Reviews**
+Basically just updating the board and assigning stuff. 
+* Meeting **next Tuesday (March 4th)** to go over completed user stories! We will essentially need to show what we have implemented so far. 
+* focus for the Part 3 submission is on functionality over visual design presumably - but we will come to a consensus regarding this during the meeting 
+
+### Demo
+We will essentially need to show what we have implemented and make it fun I guess.
+* **After next Tuesday (March 11th)**, gotta demo the working prototype to TA. _All team members have to attend the demo._
+
+### Gotta Use GitHub a Bunch
+
+***
+
+## Team Plans and Talks
+TBA
+
