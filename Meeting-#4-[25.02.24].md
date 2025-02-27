@@ -31,11 +31,17 @@
 ***
 
 ## For Next Tuesday (March 4th)
-
+### Sprint Review
+* We will go over completed user stories and essentially need to show our TA what we have implemented so far. Sort of a 'demo'
+* basically have some basic functionality and tests ready to go.
+* Focus for the Part 3 submission is on functionality over visual design presumably - but we will come to a consensus on how much visual design is necessary during the meeting. But we need to make sure the priority is the functionality, regardless.
+* Test everything!
 
 ***
 
 ##  Deliverables for Project Part 3
+(40% completion, as an overall target) 
+
 ### Addressing Feedback from Part 2
 * CRC Card updates as specified.
 * TBA
@@ -59,17 +65,27 @@ Literally just that, including details on key attributes and methods.
 
 ### **Sprint Planning and Reviews**
 Basically just updating the board and assigning stuff. 
-* Meeting **next Tuesday (March 4th)** to go over completed user stories! We will essentially need to show what we have implemented so far. 
-* focus for the Part 3 submission is on functionality over visual design presumably - but we will come to a consensus regarding this during the meeting 
+* Meeting **next Tuesday (March 4th)** to go over completed user stories!
 
-### Demo
+### Demo (~March 11th)
 We will essentially need to show what we have implemented and make it fun I guess.
-* **After next Tuesday (March 11th)**, gotta demo the working prototype to TA. _All team members have to attend the demo._
+* **After next Tuesday (presumably March 11th)**, gotta demo the working prototype to TA. _All team members have to attend the demo._
 
 ### Gotta Use GitHub a Bunch
+Just that.
 
 ***
 
 ## Team Plans and Talks
+## Main Tasks 
+* Discuss user stories and how we want to assign those. Make a plan for each of these two weeks.
+* Start writing tests.
+* Start making UML diagrams.
+* (low priority) Update CRC cards.
+
+## Task Division
+TBA
+
+## Internal Meeting Notes
 TBA
 
