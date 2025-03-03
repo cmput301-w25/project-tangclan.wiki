@@ -1,4 +1,5 @@
 ## Mood 
+|   |  |
 | ------------- | ------------- |
 | -Retrieve mood details including colour, emoticon, and emotional state  | - MoodEvent  |
 | -Define different types of moods (e.g. Anger, Happiness, Sadness, etc)  |   |
