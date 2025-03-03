@@ -9,7 +9,7 @@
 
 
 ## Profile
-| Responsibilities  | Collaborators |
+|   |  |
 | ------------- | ------------- |
 | - Can edit and retrieve username, password, email, age  | - Database  |
 | - Knows FollowingBook  | - MoodEvent |
@@ -20,7 +20,7 @@
 | - Allow filtering of mood history based on date, mood state, or keywords  |   |
 
 ## MoodEvent
-| Responsibilities  | Collaborators |
+|   |  |
 | ------------- | ------------- |
 |-Allow viewing, editing, and deleting mood events |-Mood  |
 | -Stores mood entry with time stamp  | - MoodEventBook  |
@@ -31,7 +31,7 @@
 
 
 ## FollowingBook
-| Responsibilities  | Collaborators |
+|   |  |
 | ------------- | ------------- |
 | -Stores list of users the participant follows and is followed by  | -Profile  |
 | -Store received follow requests  | -MoodEventBook  |
@@ -45,7 +45,7 @@
 | - Can add and delete profiles from the followers list  |  |
 
 ## MoodEventBook
-| Responsibilities  | Collaborators |
+|  | |
 | ------------- | ------------- |
 | - Knows Mood Events  | -MoodEvent  |
 | -Store and manage a collection of MoodEvents  | -Database  |
@@ -59,7 +59,7 @@
 
 
 ## Database
-| Responsibilities  | Collaborators |
+|   |  |
 | ------------- | ------------- |
 |-Store and retrieve all user profiles, mood events, and follow relationships  | -Profile  |
 |-Synchronize data with the backend  | -MoodEventBook  |
@@ -68,7 +68,7 @@
 |-Methods for adding, editing and deleting the following on the database  |   |
 
 ## MainActivity
-| Responsibilities  | Collaborators |
+|   |  |
 | ------------- | ------------- |
 | -Serve as main user interface  | -Mood  |
 | -Allow users to view and add mood events  | -Profile  |
