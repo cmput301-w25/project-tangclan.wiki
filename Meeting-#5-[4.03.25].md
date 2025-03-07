@@ -1,10 +1,10 @@
 # Attendance:
-[x] Julian 
-[x] Shaian
-[x] Komal
-[x] Hitey
-[x] Alissa
-[x] Selena (Online)
+- [x] Julian 
+- [x] Shaian
+- [x] Komal
+- [x] Hitey
+- [x] Alissa
+- [x] Selena (Online)
 
 # Topics of Discussion
 
