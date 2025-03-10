@@ -4,7 +4,7 @@
 - [x] Komal
 - [x] Hitey
 - [x] Alissa
-- [x] Selena (Online)
+- [x] Selena
 
 # Topics of Discussion
 
@@ -19,3 +19,4 @@
 - Shaian: Profile flow
 - Alissa: Profile flow
 - Komal: Creating a MoodEvent, adding to MoodEventBook
+- Selena: Images from Gallery/Camera, image storage and retrieval
