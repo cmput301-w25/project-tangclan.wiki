@@ -86,8 +86,15 @@ Just that.
 * (low priority) Update CRC cards.
 
 ## Task Division
-TBA
+Assigned on the Project Board. There are some less obvious tasks as well.
+* major connectivity - ensuring everything works cohesively
+* going over code for consistency and ensuring everything is in place
+* retrieval and storage practices, researching this to implement
+* camera/gallery access on a phone - which means having an Android phone physically to experiment with and make sure methods are functional
+* debugging as it comes up
+* making sure visuals match up to the Storyboard mockups, or can be reasonably adjusted to do so later
+* making sure tasks are completed as a whole
 
 ## Internal Meeting Notes
-TBA
+On Discord.
 
