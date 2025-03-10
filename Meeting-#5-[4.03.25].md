@@ -19,4 +19,4 @@
 - Shaian: Profile flow
 - Alissa: Profile flow
 - Komal: Creating a MoodEvent, adding to MoodEventBook
-- Selena: Images from Gallery/Camera, image storage and retrieval
+- Selena: MoodEvent text and image inputs, image storage and retrieval
